@@ -1,5 +1,6 @@
 import { createHmac, randomBytes, randomInt, timingSafeEqual } from 'node:crypto';
 import bcrypt from 'bcryptjs';
+import { recoveryDiagnostic } from './emailService.js';
 
 const TTL = 10 * 60_000;
 const COOLDOWN = 5 * 60_000;
@@ -42,13 +43,13 @@ export async function issueCode({ users, sendEmail }, email, secret) {
 
   try {
     await sendEmail(email, code);
-  } catch {
-    // Keep the cooldown, and never clear a newer code on a late SMTP failure.
+  } catch (error) {
+    console.error(recoveryDiagnostic(error));
+    // Keep the cooldown, and never clear a newer code on a late delivery failure.
     await users.updateMany({
       where: { id: user.id, resetTokenHash },
       data: { resetTokenHash: null },
     });
-    console.error('No se pudo enviar el correo de recuperación.');
   }
 }
 
