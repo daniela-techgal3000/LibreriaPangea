@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+    --font-sans: "Roboto Slab", Georgia, serif;
+    --font-serif: var(--font-sans);
+
+    --color-primary: #181824;
+    --color-secondary: #38CE3C;
+    --color-pangea-red: #FF0000;
+    --color-pangea-black: #000000;
+    --color-pangea-white: #FFFFFF;
+}
+
+@layer base {
+    html {
+        font-family: var(--font-sans);
+        font-weight: 400;
+    }
+
+    h1 { font-weight: 800; }
+    h2, h3, th, strong, dd { font-weight: 700; }
+    nav a, button { font-weight: 600; }
+    label { font-weight: 500; }
+    input, textarea, select { font-weight: 400; }
+
+    .recharts-wrapper,
+    .recharts-text,
+    .recharts-legend-wrapper,
+    .recharts-tooltip-wrapper {
+        font-family: var(--font-sans);
+    }
+}

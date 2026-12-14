@@ -1,0 +1,1299 @@
+[
+  {
+    "edition": "/books/OL44781670M",
+    "title": "El Retrato de Dorian Gray",
+    "authors": [
+      "Oscar Wilde"
+    ],
+    "isbn": "9786073117364",
+    "publisher": "Debolsillo",
+    "publicationYear": 2013,
+    "category": "Literatura",
+    "price": 45,
+    "quantity": 0
+  },
+  {
+    "edition": "/books/OL38874465M",
+    "title": "Frankenstein",
+    "authors": [
+      "Mary Shelley"
+    ],
+    "isbn": "9786074535426",
+    "publisher": "Selector, S.A. de C.V.",
+    "publicationYear": 2019,
+    "category": "Literatura",
+    "price": 130,
+    "quantity": 8
+  },
+  {
+    "edition": "/books/OL26499915M",
+    "title": "Cumbres borrascosas",
+    "authors": [
+      "Emily Brontë"
+    ],
+    "isbn": "9781517321741",
+    "publisher": "LibriVox",
+    "publicationYear": 2016,
+    "category": "Literatura",
+    "price": 75,
+    "quantity": 15
+  },
+  {
+    "edition": "/books/OL28317209M",
+    "title": "Ana de las tejas verdes",
+    "authors": [
+      "Lucy Maud Montgomery"
+    ],
+    "isbn": "9788427211902",
+    "publisher": "RBA",
+    "publicationYear": 2017,
+    "category": "Literatura",
+    "price": 160,
+    "quantity": 22
+  },
+  {
+    "edition": "/books/OL12951843M",
+    "title": "El Hombre Invisible",
+    "authors": [
+      "H. G. Wells"
+    ],
+    "isbn": "9789500285988",
+    "publisher": "El Ateneo",
+    "publicationYear": 2001,
+    "category": "Literatura",
+    "price": 105,
+    "quantity": 5
+  },
+  {
+    "edition": "/books/OL39200420M",
+    "title": "La máquina del tiempo",
+    "authors": [
+      "H. G. Wells"
+    ],
+    "isbn": "9788415988762",
+    "publisher": "Sportula",
+    "publicationYear": 2015,
+    "category": "Literatura",
+    "price": 50,
+    "quantity": 12
+  },
+  {
+    "edition": "/books/OL27978955M",
+    "title": "El Gran Gatsby",
+    "authors": [
+      "F. Scott Fitzgerald"
+    ],
+    "isbn": "9789977584102",
+    "publisher": "Editorial Digital",
+    "publicationYear": 2014,
+    "category": "Literatura",
+    "price": 135,
+    "quantity": 19
+  },
+  {
+    "edition": "/books/OL26500825M",
+    "title": "La Metamorfosis / The Metamorphosis",
+    "authors": [
+      "Franz Kafka"
+    ],
+    "isbn": "9788415089827",
+    "publisher": "Plutón Ediciones",
+    "publicationYear": 2018,
+    "category": "Literatura",
+    "price": 80,
+    "quantity": 2
+  },
+  {
+    "edition": "/books/OL33338961M",
+    "title": "Mil novecientos ochenta y cuatro",
+    "authors": [
+      "George Orwell"
+    ],
+    "isbn": "9788432013881",
+    "publisher": "Editorial Kraft",
+    "publicationYear": 1973,
+    "category": "Literatura",
+    "price": 165,
+    "quantity": 9
+  },
+  {
+    "edition": "/books/OL61067975M",
+    "title": "Harry Potter y la cámara secreta",
+    "authors": [
+      "J. K. Rowling"
+    ],
+    "isbn": "9788498386592",
+    "publisher": "Salamandra",
+    "publicationYear": 2017,
+    "category": "Literatura",
+    "price": 110,
+    "quantity": 16
+  },
+  {
+    "edition": "/books/OL25874368M",
+    "title": "Rebelión en la granja",
+    "authors": [
+      "George Orwell"
+    ],
+    "isbn": "9788423340668",
+    "publisher": "Booket",
+    "publicationYear": 2009,
+    "category": "Literatura",
+    "price": 55,
+    "quantity": 23
+  },
+  {
+    "edition": "/books/OL14005955M",
+    "title": "El crimen y el castigo",
+    "authors": [
+      "Фёдор Достоевский"
+    ],
+    "publisher": "Imp. y Edit. de Ramón Sopena",
+    "category": "Literatura",
+    "price": 140,
+    "quantity": 0
+  },
+  {
+    "edition": "/books/OL37828593M",
+    "title": "El extranjero",
+    "authors": [
+      "Albert Camus"
+    ],
+    "isbn": "9789687349244",
+    "publisher": "Top Emecé",
+    "publicationYear": 2000,
+    "category": "Literatura",
+    "price": 85,
+    "quantity": 13
+  },
+  {
+    "edition": "/books/OL28177146M",
+    "title": "Drácula",
+    "authors": [
+      "Bram Stoker"
+    ],
+    "isbn": "9788401492006",
+    "publisher": "Plaza & Janés",
+    "publicationYear": 1993,
+    "category": "Literatura",
+    "price": 170,
+    "quantity": 20
+  },
+  {
+    "edition": "/books/OL51658807M",
+    "title": "Emma",
+    "authors": [
+      "Jane Austen"
+    ],
+    "isbn": "9788420666556",
+    "publisher": "Alianza Editorial",
+    "publicationYear": 2007,
+    "category": "Literatura",
+    "price": 115,
+    "quantity": 3
+  },
+  {
+    "edition": "/books/OL25619504M",
+    "title": "Matar un ruiseñor",
+    "authors": [
+      "Harper Lee"
+    ],
+    "isbn": "9788498722734",
+    "publisher": "Ediciones B",
+    "publicationYear": 2011,
+    "category": "Literatura",
+    "price": 60,
+    "quantity": 10
+  },
+  {
+    "edition": "/books/OL40296213M",
+    "title": "Mujercitas",
+    "authors": [
+      "Louisa May Alcott"
+    ],
+    "isbn": "9788492548385",
+    "publisher": "Mare Nostrum",
+    "publicationYear": 2010,
+    "category": "Literatura",
+    "price": 145,
+    "quantity": 17
+  },
+  {
+    "edition": "/books/OL9116348M",
+    "title": "La guerra de los mundos",
+    "authors": [
+      "H. G. Wells"
+    ],
+    "isbn": "9788408059226",
+    "publisher": "Booket",
+    "publicationYear": 2005,
+    "category": "Literatura",
+    "price": 90,
+    "quantity": 24
+  },
+  {
+    "edition": "/books/OL38565767M",
+    "title": "Harry Potter y la piedra filosofal",
+    "authors": [
+      "J. K. Rowling"
+    ],
+    "isbn": "9788478885619",
+    "publisher": "Emecé Editores",
+    "publicationYear": 2000,
+    "category": "Literatura",
+    "price": 175,
+    "quantity": 7
+  },
+  {
+    "edition": "/books/OL38095018M",
+    "title": "Romper el Círculo (It Ends with Us)",
+    "authors": [
+      "Colleen Hoover"
+    ],
+    "isbn": "9786070788147",
+    "publisher": "Editorial Planeta, S. A.",
+    "publicationYear": 2022,
+    "category": "Literatura",
+    "price": 120,
+    "quantity": 14
+  },
+  {
+    "edition": "/books/OL13313540M",
+    "title": "Biología",
+    "authors": [
+      "Neil Alexander Campbell"
+    ],
+    "isbn": "9788479039981",
+    "publisher": "Editorial Medica Panamericana",
+    "publicationYear": 2007,
+    "category": "Ciencia",
+    "price": 205,
+    "quantity": 21
+  },
+  {
+    "edition": "/books/OL35620076M",
+    "title": "Una breve historia de casi todo",
+    "authors": [
+      "Bill Bryson"
+    ],
+    "isbn": "9789876090285",
+    "publisher": "RBA",
+    "publicationYear": 2006,
+    "category": "Ciencia",
+    "price": 70,
+    "quantity": 4
+  },
+  {
+    "edition": "/books/OL34404482M",
+    "title": "¿QUÉ PASARÍA SI.. .?",
+    "authors": [
+      "Randall Munroe"
+    ],
+    "isbn": "9788403501171",
+    "publisher": "Aguilar, S. A. de Ediciones-Grupo Santillana",
+    "category": "Ciencia",
+    "price": 155,
+    "quantity": 0
+  },
+  {
+    "edition": "/books/OL47034151M",
+    "title": "Historia del tiempo (Spanish Edition)",
+    "authors": [
+      "Stephen Hawking"
+    ],
+    "isbn": "9786077473466",
+    "publisher": "Critica",
+    "publicationYear": 2018,
+    "category": "Ciencia",
+    "price": 240,
+    "quantity": 18
+  },
+  {
+    "edition": "/books/OL13189241M",
+    "title": "Cosmos",
+    "authors": [
+      "Carl Sagan"
+    ],
+    "isbn": "9788408053040",
+    "publisher": "Planeta",
+    "publicationYear": 2004,
+    "category": "Ciencia",
+    "price": 105,
+    "quantity": 1
+  },
+  {
+    "edition": "/books/OL9116360M",
+    "title": "El Mundo y Sus Demonios",
+    "authors": [
+      "Carl Sagan"
+    ],
+    "isbn": "9788408060154",
+    "publisher": "Planeta",
+    "publicationYear": 2005,
+    "category": "Ciencia",
+    "price": 190,
+    "quantity": 8
+  },
+  {
+    "edition": "/books/OL30777366M",
+    "title": "Por qué dormimos",
+    "authors": [
+      "Matthew P. Walker"
+    ],
+    "isbn": "9781713584834",
+    "publisher": "Audible Studios",
+    "publicationYear": 2020,
+    "category": "Ciencia",
+    "price": 55,
+    "quantity": 15
+  },
+  {
+    "edition": "/books/OL25939140M",
+    "title": "De animales a dioses",
+    "authors": [
+      "Yuval Noah Harari"
+    ],
+    "isbn": "9789588806839",
+    "publisher": "Debate",
+    "publicationYear": 2014,
+    "category": "Ciencia",
+    "price": 140,
+    "quantity": 22
+  },
+  {
+    "edition": "/books/OL30624885M",
+    "title": "El limpiador de código",
+    "authors": [
+      "Robert C. Martin"
+    ],
+    "isbn": "9788441540842",
+    "publisher": "Anaya Multimedia",
+    "publicationYear": 2019,
+    "category": "Tecnología",
+    "price": 65,
+    "quantity": 5
+  },
+  {
+    "edition": "/books/OL26358327M",
+    "title": "Steve Jobs",
+    "authors": [
+      "Walter Isaacson"
+    ],
+    "isbn": "9788499921181",
+    "publisher": "Random House Mondadori (Debate)",
+    "publicationYear": 2011,
+    "category": "Tecnología",
+    "price": 150,
+    "quantity": 12
+  },
+  {
+    "edition": "/books/OL9177883M",
+    "title": "Lenguaje de Programacion C, El - 2b0 Ed.",
+    "authors": [
+      "Brian W. Kernighan",
+      "Dennis MacAlistair Ritchie"
+    ],
+    "isbn": "9789688802052",
+    "publisher": "Prentice Hall",
+    "publicationYear": 1995,
+    "category": "Tecnología",
+    "price": 235,
+    "quantity": 19
+  },
+  {
+    "edition": "/books/OL22928315M",
+    "title": "Conceptos de computación",
+    "authors": [
+      "June Jamrich Parsons",
+      "Dan Oja"
+    ],
+    "isbn": "9789687529141",
+    "publisher": "International Thomson Publishing",
+    "publicationYear": 1997,
+    "category": "Tecnología",
+    "price": 320,
+    "quantity": 2
+  },
+  {
+    "edition": "/books/OL47362226M",
+    "title": "JavaScript",
+    "authors": [
+      "David Flanagan"
+    ],
+    "isbn": "9788441522022",
+    "publisher": "Anaya Multimedia",
+    "publicationYear": 2007,
+    "category": "Tecnología",
+    "price": 110,
+    "quantity": 9
+  },
+  {
+    "edition": "/books/OL31987444M",
+    "title": "Arquitectura limpia",
+    "authors": [
+      "Robert C. Martin"
+    ],
+    "isbn": "9788441539907",
+    "publisher": "Anaya Multimedia",
+    "publicationYear": 2018,
+    "category": "Tecnología",
+    "price": 195,
+    "quantity": 0
+  },
+  {
+    "edition": "/books/OL35692643M",
+    "title": "Superinteligencia",
+    "authors": [
+      "Nick Bostrom"
+    ],
+    "publisher": "TEELL",
+    "publicationYear": 2016,
+    "category": "Tecnología",
+    "price": 280,
+    "quantity": 23
+  },
+  {
+    "edition": "/books/OL26445405M",
+    "title": "Armas de destrucción matemática",
+    "authors": [
+      "Cathy O'Neil"
+    ],
+    "isbn": "9788494740848",
+    "publisher": "Capitán Swing",
+    "publicationYear": 2018,
+    "category": "Tecnología",
+    "price": 70,
+    "quantity": 6
+  },
+  {
+    "edition": "/books/OL26318881M",
+    "title": "En el principio... fue la línea de comandos",
+    "authors": [
+      "Neal Stephenson"
+    ],
+    "isbn": "9788493298227",
+    "publisher": "Traficantes de Sueños",
+    "publicationYear": 2003,
+    "category": "Tecnología",
+    "price": 155,
+    "quantity": 13
+  },
+  {
+    "edition": "/books/OL13321028M",
+    "title": "Los Códigos Secretos",
+    "authors": [
+      "Simon Singh"
+    ],
+    "isbn": "9788483062784",
+    "publisher": "Debate",
+    "publicationYear": 2000,
+    "category": "Tecnología",
+    "price": 240,
+    "quantity": 20
+  },
+  {
+    "edition": "/books/OL24657684M",
+    "title": "Redes de Computadoras",
+    "authors": [
+      "Andrew S. Tanenbaum"
+    ],
+    "isbn": "9789688809587",
+    "publisher": "Prentice Hall",
+    "publicationYear": 1998,
+    "category": "Tecnología",
+    "price": 325,
+    "quantity": 3
+  },
+  {
+    "edition": "/books/OL26936333M",
+    "title": "Los innovadores",
+    "authors": [
+      "Walter Isaacson"
+    ],
+    "isbn": "9781101873281",
+    "publicationYear": 2014,
+    "category": "Tecnología",
+    "price": 115,
+    "quantity": 10
+  },
+  {
+    "edition": "/books/OL40604533M",
+    "title": "Tao Te Ching",
+    "authors": [
+      "老子"
+    ],
+    "isbn": "9788441438163",
+    "publisher": "Editorial Edaf, S.L.",
+    "publicationYear": 2018,
+    "category": "Filosofía",
+    "price": 190,
+    "quantity": 17
+  },
+  {
+    "edition": "/books/OL56013148M",
+    "title": "Historia de la Filosofía",
+    "authors": [
+      "Will Durant"
+    ],
+    "isbn": "9781508446903",
+    "publisher": "CreateSpace Independent Publishing Platform",
+    "publicationYear": 2015,
+    "category": "Filosofía",
+    "price": 120,
+    "quantity": 24
+  },
+  {
+    "edition": "/books/OL38211806M",
+    "title": "El mito de Sísifo",
+    "authors": [
+      "Albert Camus"
+    ],
+    "isbn": "9788420618418",
+    "publisher": "Alianza",
+    "publicationYear": 1985,
+    "category": "Filosofía",
+    "price": 50,
+    "quantity": 7
+  },
+  {
+    "edition": "/books/OL27017387M",
+    "title": "Apología de Sócrates",
+    "authors": [
+      "Plato"
+    ],
+    "isbn": "9781413520422",
+    "publisher": "El Cid Editor",
+    "publicationYear": 1970,
+    "category": "Filosofía",
+    "price": 135,
+    "quantity": 14
+  },
+  {
+    "edition": "/books/OL23055161M",
+    "title": "Discurso del método",
+    "authors": [
+      "René Descartes"
+    ],
+    "isbn": "9788495311719",
+    "publisher": "Mestas Ediciones",
+    "publicationYear": 2001,
+    "category": "Filosofía",
+    "price": 65,
+    "quantity": 0
+  },
+  {
+    "edition": "/books/OL24372558M",
+    "title": "Así habló Zarathustra",
+    "authors": [
+      "Friedrich Nietzsche"
+    ],
+    "isbn": "9788420613772",
+    "publisher": "Alianza Editorial",
+    "publicationYear": 1972,
+    "category": "Filosofía",
+    "price": 150,
+    "quantity": 4
+  },
+  {
+    "edition": "/books/OL51153409M",
+    "title": "El príncipe",
+    "authors": [
+      "Niccolò Machiavelli"
+    ],
+    "isbn": "9789806423367",
+    "publisher": "El Nacional",
+    "publicationYear": 2004,
+    "category": "Filosofía",
+    "price": 80,
+    "quantity": 11
+  },
+  {
+    "edition": "/books/OL9138690M",
+    "title": "El Anticristo",
+    "authors": [
+      "Friedrich Nietzsche"
+    ],
+    "isbn": "9789507220869",
+    "publisher": "Andromeda Publications",
+    "publicationYear": 2004,
+    "category": "Filosofía",
+    "price": 165,
+    "quantity": 18
+  },
+  {
+    "edition": "/books/OL6041800M",
+    "title": "Los problemas de la filosofía.",
+    "authors": [
+      "Bertrand Russell"
+    ],
+    "publisher": "Editorial Labor",
+    "publicationYear": 1937,
+    "category": "Filosofía",
+    "price": 95,
+    "quantity": 1
+  },
+  {
+    "edition": "/books/OL27031018M",
+    "title": "El banquete, o, Del amor",
+    "authors": [
+      "Plato"
+    ],
+    "isbn": "9789879870549",
+    "publisher": "Pluma y Papel",
+    "publicationYear": 2001,
+    "category": "Filosofía",
+    "price": 180,
+    "quantity": 8
+  },
+  {
+    "edition": "/books/OL30637527M",
+    "title": "Fedón",
+    "authors": [
+      "Plato"
+    ],
+    "isbn": "9789871093717",
+    "publisher": "Gradifco",
+    "publicationYear": 2006,
+    "category": "Filosofía",
+    "price": 110,
+    "quantity": 15
+  },
+  {
+    "edition": "/books/OL12992122M",
+    "title": "Estructura de Las Revoluciones Cientificas",
+    "authors": [
+      "Thomas S. Kuhn"
+    ],
+    "isbn": "9789505571130",
+    "publisher": "Fondo de Cultura Economica USA",
+    "publicationYear": 1993,
+    "category": "Filosofía",
+    "price": 195,
+    "quantity": 22
+  },
+  {
+    "edition": "/books/OL2270396M",
+    "title": "Etica a Nicomaco",
+    "authors": [
+      "Aristotle"
+    ],
+    "isbn": "9788425902048",
+    "publisher": "Centro de Estudios Constitucionales",
+    "publicationYear": 1985,
+    "category": "Filosofía",
+    "price": 125,
+    "quantity": 5
+  },
+  {
+    "edition": "/books/OL54430501M",
+    "title": "Arte de la Guerra",
+    "authors": [
+      "孙武 (Sun Tzu)"
+    ],
+    "isbn": "9781468072112",
+    "publisher": "CreateSpace Independent Publishing Platform",
+    "publicationYear": 2011,
+    "category": "Historia",
+    "price": 140,
+    "quantity": 12
+  },
+  {
+    "edition": "/books/OL31999439M",
+    "title": "La otra historia de los Estados Unidos",
+    "authors": [
+      "Howard Zinn"
+    ],
+    "isbn": "9789590606427",
+    "publisher": "Editorial de Ciencias Sociales",
+    "publicationYear": 2004,
+    "category": "Historia",
+    "price": 225,
+    "quantity": 19
+  },
+  {
+    "edition": "/books/OL37823049M",
+    "title": "Manifiesto comunista",
+    "authors": [
+      "Karl Marx",
+      "Friedrich Engels"
+    ],
+    "isbn": "9789800115503",
+    "publisher": "Biblioteca Basica",
+    "publicationYear": 2007,
+    "category": "Historia",
+    "price": 100,
+    "quantity": 0
+  },
+  {
+    "edition": "/books/OL58884238M",
+    "title": "En deuda",
+    "authors": [
+      "David Graeber"
+    ],
+    "isbn": "9788434433533",
+    "publisher": "Ariel ediciones",
+    "publicationYear": 2021,
+    "category": "Historia",
+    "price": 185,
+    "quantity": 9
+  },
+  {
+    "edition": "/books/OL26304925M",
+    "title": "Armas, gérmenes y acero",
+    "authors": [
+      "Jared Diamond"
+    ],
+    "isbn": "9788483061206",
+    "publisher": "Debate",
+    "publicationYear": 1998,
+    "category": "Historia",
+    "price": 60,
+    "quantity": 16
+  },
+  {
+    "edition": "/books/OL26977347M",
+    "title": "21 lecciones para el siglo XXI",
+    "authors": [
+      "Yuval Noah Harari"
+    ],
+    "isbn": "9781949061000",
+    "publisher": "Penguin Random House Grupo Editorial (Debate)",
+    "publicationYear": 2019,
+    "category": "Historia",
+    "price": 145,
+    "quantity": 23
+  },
+  {
+    "edition": "/books/OL26483361M",
+    "title": "Homo deus : breve historia del mañana",
+    "authors": [
+      "Yuval Noah Harari"
+    ],
+    "isbn": "9788499926711",
+    "publisher": "Debate",
+    "publicationYear": 2017,
+    "category": "Historia",
+    "price": 230,
+    "quantity": 6
+  },
+  {
+    "edition": "/books/OL47387663M",
+    "title": "Los filósofos terrenales",
+    "authors": [
+      "Robert L. Heilbroner"
+    ],
+    "isbn": "9788491040330",
+    "publisher": "Alianza Editorial",
+    "publicationYear": 2015,
+    "category": "Historia",
+    "price": 105,
+    "quantity": 13
+  },
+  {
+    "edition": "/books/OL13262623M",
+    "title": "Historia",
+    "authors": [
+      "Ἡρόδοτος"
+    ],
+    "isbn": "9788437617114",
+    "publisher": "Ediciones Cátedra",
+    "publicationYear": 2004,
+    "category": "Historia",
+    "price": 190,
+    "quantity": 20
+  },
+  {
+    "edition": "/books/OL40296399M",
+    "title": "El diario de Ana Frank",
+    "authors": [
+      "Anne Frank"
+    ],
+    "isbn": "9781681653655",
+    "publisher": "Abg-Selector USA",
+    "publicationYear": 2016,
+    "category": "Historia",
+    "price": 65,
+    "quantity": 3
+  },
+  {
+    "edition": "/books/OL27234127M",
+    "title": "Mindset",
+    "authors": [
+      "Carol S. Dweck"
+    ],
+    "isbn": "9788416579167",
+    "publicationYear": 2016,
+    "category": "Psicología",
+    "price": 150,
+    "quantity": 10
+  },
+  {
+    "edition": "/books/OL26313535M",
+    "title": "Inteligencia emocional",
+    "authors": [
+      "Daniel Goleman"
+    ],
+    "isbn": "9788447102259",
+    "publisher": "Salvat",
+    "publicationYear": 2005,
+    "category": "Psicología",
+    "price": 60,
+    "quantity": 17
+  },
+  {
+    "edition": "/books/OL13311812M",
+    "title": "Juegos en que participamos (Games People Play: The Psychology of Human Relationships)",
+    "authors": [
+      "Eric Berne"
+    ],
+    "isbn": "9788478715633",
+    "publisher": "Rba",
+    "publicationYear": 2007,
+    "category": "Psicología",
+    "price": 145,
+    "quantity": 24
+  },
+  {
+    "edition": "/books/OL53815623M",
+    "title": "La psicología del dinero",
+    "authors": [
+      "Morgan Housel"
+    ],
+    "isbn": "9786075697109",
+    "publisher": "Paidós",
+    "publicationYear": 2023,
+    "category": "Psicología",
+    "price": 55,
+    "quantity": 0
+  },
+  {
+    "edition": "/books/OL26482265M",
+    "title": "El hombre en busca de sentido",
+    "authors": [
+      "Viktor Emil Frankl"
+    ],
+    "isbn": "9788425423314",
+    "publisher": "Herder",
+    "publicationYear": 2013,
+    "category": "Psicología",
+    "price": 140,
+    "quantity": 14
+  },
+  {
+    "edition": "/books/OL26497213M",
+    "title": "El poder de los hábitos",
+    "authors": [
+      "Charles Duhigg"
+    ],
+    "isbn": "9788479538163",
+    "publisher": "Ediciones Urano",
+    "publicationYear": 2012,
+    "category": "Psicología",
+    "price": 50,
+    "quantity": 21
+  },
+  {
+    "edition": "/books/OL9894204M",
+    "title": "Mujeres Que Corren Con Los Lobos",
+    "authors": [
+      "Clarissa Pinkola Estés"
+    ],
+    "isbn": "9788440697455",
+    "publisher": "Ediciones B",
+    "publicationYear": 2002,
+    "category": "Psicología",
+    "price": 135,
+    "quantity": 4
+  },
+  {
+    "edition": "/books/OL27234107M",
+    "title": "Grit",
+    "authors": [
+      "Angela Duckworth"
+    ],
+    "isbn": "9788479539641",
+    "publicationYear": 2016,
+    "category": "Psicología",
+    "price": 45,
+    "quantity": 11
+  },
+  {
+    "edition": "/books/OL23038120M",
+    "title": "Psicología de la conducta anormal",
+    "authors": [
+      "Gerald C. Davison",
+      "John M. Neale"
+    ],
+    "isbn": "9789681849344",
+    "publisher": "Limusa Wiley",
+    "publicationYear": 2000,
+    "category": "Psicología",
+    "price": 130,
+    "quantity": 18
+  },
+  {
+    "edition": "/books/OL34654274M",
+    "title": "Comunicación No Violenta",
+    "authors": [
+      "Marshall B. Rosenberg"
+    ],
+    "isbn": "9781934336199",
+    "publisher": "Puddledancer Press",
+    "publicationYear": 2019,
+    "category": "Psicología",
+    "price": 215,
+    "quantity": 1
+  },
+  {
+    "edition": "/books/OL9117850M",
+    "title": "El Hombre y Sus Simbolos",
+    "authors": [
+      "Carl Gustav Jung",
+      "Marie-Louise von Franz"
+    ],
+    "isbn": "9788421742082",
+    "publisher": "Noguer Y Caralt Editores",
+    "publicationYear": 1995,
+    "category": "Psicología",
+    "price": 125,
+    "quantity": 8
+  },
+  {
+    "edition": "/books/OL23033474M",
+    "title": "Fluir (Flow)",
+    "authors": [
+      "Mihaly Csikszentmihalyi"
+    ],
+    "isbn": "9788472453722",
+    "publisher": "Editorial Kairós",
+    "publicationYear": 1997,
+    "category": "Psicología",
+    "price": 210,
+    "quantity": 15
+  },
+  {
+    "edition": "/books/OL46528354M",
+    "title": "El Superzorro",
+    "authors": [
+      "Roald Dahl"
+    ],
+    "isbn": "9789705800764",
+    "publisher": "Alfaguara",
+    "publicationYear": 2007,
+    "category": "Literatura infantil",
+    "price": 120,
+    "quantity": 22
+  },
+  {
+    "edition": "/books/OL37934971M",
+    "title": "James y el melocotón gigante",
+    "authors": [
+      "Roald Dahl"
+    ],
+    "isbn": "9788491221296",
+    "publisher": "Santillana Educación, S.L.",
+    "publicationYear": 2016,
+    "category": "Literatura infantil",
+    "price": 100,
+    "quantity": 5
+  },
+  {
+    "edition": "/books/OL22950522M",
+    "title": "Adivina cuanto te quiero",
+    "authors": [
+      "Sam McBratney"
+    ],
+    "isbn": "9788488342065",
+    "publisher": "KóKinos",
+    "publicationYear": 1995,
+    "category": "Literatura infantil",
+    "price": 80,
+    "quantity": 0
+  },
+  {
+    "edition": "/books/OL35207677M",
+    "title": "Coraline (edición Ilustrada) /Coraline. (Illustrated Edition)",
+    "authors": [
+      "Neil Gaiman"
+    ],
+    "isbn": "9788418637032",
+    "publisher": "Publicaciones y Ediciones Salamandra, S.A.",
+    "publicationYear": 2022,
+    "category": "Literatura infantil",
+    "price": 60,
+    "quantity": 19
+  },
+  {
+    "edition": "/books/OL799594M",
+    "title": "El jardín secreto",
+    "authors": [
+      "Frances Hodgson Burnett"
+    ],
+    "isbn": "9780486291994",
+    "publisher": "Dover Publications",
+    "publicationYear": 1996,
+    "category": "Literatura infantil",
+    "price": 145,
+    "quantity": 2
+  },
+  {
+    "edition": "/books/OL10950350M",
+    "title": "Conejo De Terciopelo",
+    "authors": [
+      "Margery Williams Bianco"
+    ],
+    "isbn": "9780613065092",
+    "publisher": "Tandem Library",
+    "publicationYear": 2001,
+    "category": "Literatura infantil",
+    "price": 125,
+    "quantity": 9
+  },
+  {
+    "edition": "/books/OL39480967M",
+    "title": "Charlie y la fábrica de chocolate",
+    "authors": [
+      "Roald Dahl"
+    ],
+    "isbn": "9788420447711",
+    "publisher": "Alfaguara",
+    "publicationYear": 2000,
+    "category": "Literatura infantil",
+    "price": 105,
+    "quantity": 16
+  },
+  {
+    "edition": "/books/OL23123142M",
+    "title": "Diario de Greg",
+    "authors": [
+      "Jeff Kinney"
+    ],
+    "isbn": "9781933032528",
+    "publisher": "Lectorum Publications",
+    "publicationYear": 2008,
+    "category": "Literatura infantil",
+    "price": 85,
+    "quantity": 23
+  },
+  {
+    "edition": "/books/OL22007893M",
+    "title": "El Principito / The Little Prince",
+    "authors": [
+      "Antoine de Saint-Exupéry"
+    ],
+    "isbn": "9788459912013",
+    "publisher": "Enrique Sainz",
+    "publicationYear": 1994,
+    "category": "Literatura infantil",
+    "price": 65,
+    "quantity": 6
+  },
+  {
+    "edition": "/books/OL13358579M",
+    "title": "El Patito Feo/ the Ugly Duckling",
+    "authors": [
+      "Hans Christian Andersen"
+    ],
+    "isbn": "9788496388215",
+    "publisher": "Kalandraka",
+    "publicationYear": 2005,
+    "category": "Literatura infantil",
+    "price": 45,
+    "quantity": 13
+  },
+  {
+    "edition": "/books/OL26084938M",
+    "title": "Un Puente Hacia Terabithia",
+    "authors": [
+      "Katherine Paterson"
+    ],
+    "isbn": "9781933032771",
+    "publisher": "Noguer",
+    "publicationYear": 2017,
+    "category": "Literatura infantil",
+    "price": 130,
+    "quantity": 20
+  },
+  {
+    "edition": "/books/OL38227423M",
+    "title": "El gran gigante bonachon",
+    "authors": [
+      "Roald Dahl"
+    ],
+    "isbn": "9786070118098",
+    "publisher": "Alfaguara Juvenil",
+    "publicationYear": 2013,
+    "category": "Literatura infantil",
+    "price": 110,
+    "quantity": 3
+  },
+  {
+    "edition": "/books/OL9549971M",
+    "title": "Las telarañas de Carlota",
+    "authors": [
+      "E. B. White"
+    ],
+    "isbn": "9780833573452",
+    "publisher": "Rebound by Sagebrush",
+    "publicationYear": 1997,
+    "category": "Literatura infantil",
+    "price": 90,
+    "quantity": 10
+  },
+  {
+    "edition": "/books/OL39472960M",
+    "title": "Matilda",
+    "authors": [
+      "Roald Dahl"
+    ],
+    "isbn": "9786070115219",
+    "publisher": "Alfaguara Juvenil",
+    "publicationYear": 2013,
+    "category": "Literatura infantil",
+    "price": 70,
+    "quantity": 0
+  },
+  {
+    "edition": "/books/OL51155019M",
+    "title": "Hábitos Atómicos",
+    "authors": [
+      "James Clear"
+    ],
+    "isbn": "9786075696140",
+    "publisher": "Ediciones Paidós",
+    "publicationYear": 2024,
+    "category": "Desarrollo personal",
+    "price": 70,
+    "quantity": 24
+  },
+  {
+    "edition": "/books/OL61370328M",
+    "title": "La montaña eres tú",
+    "authors": [
+      "Brianna Wiest"
+    ],
+    "isbn": "9786070788734",
+    "publisher": "Planeta Publishing",
+    "publicationYear": 2022,
+    "category": "Desarrollo personal",
+    "price": 155,
+    "quantity": 7
+  },
+  {
+    "edition": "/books/OL23044888M",
+    "title": "Tráguese ese sapo!",
+    "authors": [
+      "Brian Tracy"
+    ],
+    "isbn": "9788495787347",
+    "publisher": "Empresa Activa",
+    "publicationYear": 2003,
+    "category": "Desarrollo personal",
+    "price": 95,
+    "quantity": 14
+  },
+  {
+    "edition": "/books/OL47157200M",
+    "title": "Atrévete a no gustar",
+    "authors": [
+      "Ichirō Kishimi",
+      "Fumitake Koga"
+    ],
+    "isbn": "9788408184164",
+    "publisher": "Zenith",
+    "publicationYear": 2018,
+    "category": "Desarrollo personal",
+    "price": 180,
+    "quantity": 21
+  },
+  {
+    "edition": "/books/OL26937607M",
+    "title": "¡Eres un chingón!",
+    "authors": [
+      "Jen Sincero"
+    ],
+    "isbn": "9786070738425",
+    "publisher": "Planeta Publishing Corporation",
+    "publicationYear": 2017,
+    "category": "Desarrollo personal",
+    "price": 120,
+    "quantity": 4
+  },
+  {
+    "edition": "/books/OL47312192M",
+    "title": "El obstáculo es el camino",
+    "authors": [
+      "Ryan Holiday"
+    ],
+    "isbn": "9786075278346",
+    "publisher": "Oceano",
+    "publicationYear": 2020,
+    "category": "Desarrollo personal",
+    "price": 60,
+    "quantity": 11
+  },
+  {
+    "edition": "/books/OL61061302M",
+    "title": "Piense y hágase rico",
+    "authors": [
+      "Napoleon Hill"
+    ],
+    "publisher": "Taller del Éxito",
+    "publicationYear": 2008,
+    "category": "Desarrollo personal",
+    "price": 145,
+    "quantity": 18
+  },
+  {
+    "edition": "/books/OL24069443M",
+    "title": "El monje que vendio su ferrari",
+    "authors": [
+      "Robin S. Sharma"
+    ],
+    "isbn": "9780307475398",
+    "publisher": "Vintage Español",
+    "publicationYear": 2010,
+    "category": "Desarrollo personal",
+    "price": 85,
+    "quantity": 1
+  },
+  {
+    "edition": "/books/OL48116212M",
+    "title": "Cómo ganar amigos e influir sobre las personas",
+    "authors": [
+      "Dale Carnegie"
+    ],
+    "isbn": "9789586393096",
+    "publisher": "Debolsillo",
+    "publicationYear": 2013,
+    "category": "Desarrollo personal",
+    "price": 170,
+    "quantity": 8
+  },
+  {
+    "edition": "/books/OL9140914M",
+    "title": "El hombre más rico de Babilonia",
+    "authors": [
+      "George S. Clason"
+    ],
+    "isbn": "9788477203711",
+    "publisher": "Obelisco",
+    "publicationYear": 2001,
+    "category": "Desarrollo personal",
+    "price": 110,
+    "quantity": 15
+  },
+  {
+    "edition": "/books/OL47548584M",
+    "title": "Piensa como un monje",
+    "authors": [
+      "Jay Shetty"
+    ],
+    "isbn": "9788425358029",
+    "publisher": "Grijalbo",
+    "publicationYear": 2020,
+    "category": "Desarrollo personal",
+    "price": 50,
+    "quantity": 0
+  }
+]

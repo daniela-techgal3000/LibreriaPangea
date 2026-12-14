@@ -1,0 +1,142 @@
+// The schema.prisma file is like a blueprint of my database.
+//It tells Prisma What tables your database needs.What information each table stores. What type of information each field accepts.
+//How tables relate to one another.
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+enum MovementType {
+  ENTRY
+  EXIT
+  ADJUSTMENT
+}
+
+enum AccessEvent {
+  LOGIN_SUCCESS
+  LOGIN_FAILED
+  LOGOUT
+}
+
+model Role {
+  id        Int      @id @default(autoincrement())
+  name      String   @unique
+  users     User[]
+  createdAt DateTime @default(now())
+}
+
+model User {
+  id           Int     @id @default(autoincrement())
+  name         String
+  email        String  @unique
+  passwordHash String
+  isActive     Boolean @default(true)
+
+  // Login security
+  failedAttempts Int       @default(0)
+  lockedUntil    DateTime?
+
+  // Password recovery
+  resetTokenHash    String?
+  resetTokenExpires DateTime?
+  resetAttempts     Int       @default(0)
+
+  // User permissions
+  roleId Int
+  role   Role @relation(fields: [roleId], references: [id])
+
+  // Relationships
+  movements  InventoryMovement[]
+  accessLogs AccessLog[]
+
+  // Timestamps
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model Book {
+  id              Int                 @id @default(autoincrement())
+  title           String
+  isbn            String?             @unique
+  description     String?
+  publisher       String?
+  publicationYear Int?
+  price           Decimal?            @db.Decimal(10, 2)
+  authors         BookAuthor[]
+  categories      BookCategory[]
+  inventory       Inventory?
+  isActive        Boolean             @default(true)
+  movements       InventoryMovement[]
+  createdAt       DateTime            @default(now())
+  updatedAt       DateTime            @updatedAt
+}
+
+model Author {
+  id        Int          @id @default(autoincrement())
+  name      String
+  biography String?
+  isActive  Boolean      @default(true)
+  books     BookAuthor[]
+  createdAt DateTime     @default(now())
+}
+
+model Category {
+  id        Int            @id @default(autoincrement())
+  name      String         @unique
+  books     BookCategory[]
+  createdAt DateTime       @default(now())
+}
+
+model BookAuthor {
+  bookId   Int
+  authorId Int
+  book     Book   @relation(fields: [bookId], references: [id], onDelete: Cascade)
+  author   Author @relation(fields: [authorId], references: [id], onDelete: Cascade)
+
+  @@id([bookId, authorId])
+}
+
+model BookCategory {
+  bookId     Int
+  categoryId Int
+  book       Book     @relation(fields: [bookId], references: [id], onDelete: Cascade)
+  category   Category @relation(fields: [categoryId], references: [id], onDelete: Cascade)
+
+  @@id([bookId, categoryId])
+}
+
+model Inventory {
+  id        Int      @id @default(autoincrement())
+  bookId    Int      @unique
+  quantity  Int      @default(0)
+  book      Book     @relation(fields: [bookId], references: [id], onDelete: Cascade)
+  updatedAt DateTime @updatedAt
+}
+
+model InventoryMovement {
+  id        Int          @id @default(autoincrement())
+  bookId    Int
+  userId    Int?
+  type      MovementType
+  quantity  Int
+  note      String?
+  book      Book         @relation(fields: [bookId], references: [id])
+  user      User?        @relation(fields: [userId], references: [id], onDelete: SetNull)
+  createdAt DateTime     @default(now())
+}
+
+model AccessLog {
+  id        Int         @id @default(autoincrement())
+  userId    Int?
+  event     AccessEvent
+  ipAddress String?
+  browser   String?
+  user      User?       @relation(fields: [userId], references: [id], onDelete: SetNull)
+  createdAt DateTime    @default(now())
+
+  @@index([createdAt])
+}

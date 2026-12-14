@@ -1,0 +1,48 @@
+
+# Dependencies
+node_modules/
+
+# Sensitive environment variables
+.env
+.env.*
+!.env.example
+
+# Build files
+dist/
+build/
+
+# Logsgit init
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Local AI development assistant files
+.agents/
+.claude/
+.windsurf/
+
+# Database backups and local databases
+*.dump
+*.bak
+*.backup
+*.db
+*.sqlite
+*.sqlite3
+backups/
+dumps/
+
+# Private keys and certificates
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Credentials
+credentials.json
+service-account*.json
+secrets.json
+
+# Test coverage
+coverage/
