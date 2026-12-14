@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import nodemailer from 'nodemailer';
 import { sendPasswordResetEmail } from '../src/services/emailService.js';
+import { issueCode } from '../src/services/recoveryService.js';
 
 const scope = 'https://www.googleapis.com/auth/gmail.send';
 const send = () => sendPasswordResetEmail('customer@example.org', '001234');
@@ -61,4 +62,44 @@ test('empty Gmail and Brevo settings preserve local SMTP', async t => {
   const smtp = t.mock.method(nodemailer, 'createTransport', () => ({ sendMail: async () => {} }));
   await send();
   assert.equal(smtp.mock.calls[0].arguments[0].host, 'smtp.gmail.com');
+});
+
+test('recovery logs only safe Gmail diagnostics and clears failed codes', async t => {
+  const log = t.mock.method(console, 'error', () => {});
+  const request = t.mock.method(globalThis, 'fetch', async () => { throw Error('mock-secret'); });
+  const users = {
+    findUnique: async () => ({ id: 1, isActive: true }),
+    updateMany: t.mock.fn(async () => ({ count: 1 })),
+  };
+  async function check(expected) {
+    const before = log.mock.callCount();
+    await issueCode({ users, sendEmail: sendPasswordResetEmail }, 'customer@example.org', 'dummy');
+    assert.equal(log.mock.callCount(), before + 1);
+    assert.deepEqual(log.mock.calls.at(-1).arguments, [expected]);
+    assert.deepEqual(users.updateMany.mock.calls.at(-1).arguments[0].data, { resetTokenHash: null });
+  }
+  process.env.GMAIL_CLIENT_SECRET = ' ';
+  await check('GMAIL_CONFIG_MISSING clientSecret');
+  assert.equal(request.mock.callCount(), 0);
+  Object.assign(process.env, settings);
+  await check('GMAIL_OAUTH_FAILED request_failed');
+  for (const [error, expected] of [
+    ['invalid_grant', 'GMAIL_REFRESH_TOKEN_INVALID 400 invalid_grant'],
+    ['invalid_client', 'GMAIL_OAUTH_FAILED 400 invalid_client'],
+    ['mock-secret', 'GMAIL_OAUTH_FAILED 400'],
+  ]) {
+    request.mock.mockImplementation(async () => Response.json({ error, error_description: 'mock-secret' }, { status: 400 }));
+    await check(expected);
+  }
+  for (const [status, reason, expected] of [
+    [401, 'authError', 'GMAIL_AUTHORIZATION_FAILED 401 authError'],
+    [403, 'insufficientPermissions', 'GMAIL_AUTHORIZATION_FAILED 403 insufficientPermissions'],
+    [403, 'rateLimitExceeded', 'GMAIL_DELIVERY_FAILED 403 rateLimitExceeded'],
+    [500, 'customer@example.org', 'GMAIL_DELIVERY_FAILED 500'],
+  ]) {
+    request.mock.mockImplementation(async url => url.startsWith('https://oauth2.')
+      ? Response.json({ access_token: 'mock-access', scope })
+      : Response.json({ error: { message: 'mock-secret', errors: [{ reason }] } }, { status }));
+    await check(expected);
+  }
 });
