@@ -9,7 +9,20 @@ Connect the private GitHub repo on `main`. Leave Root Directory empty on both se
 - Set Health Check Path to `/healthz`. Leave PORT to Render.
 - Keep `NODE_ENV=production`, `JWT_EXPIRES_IN=1h`, `DATABASE_URL` (internal Render PostgreSQL 18 URL in the same region), `JWT_SECRET` and `RESET_CODE_SECRET`. Use independent random secrets of at least 32 bytes each.
 - Add `FRONTEND_URL=https://<static-host>`. Only this browser origin gets CORS permission. Keep the backend behind Render's proxy. Verify that rate limiting sees distinct client IPs from Wi-Fi and mobile data and ignores extra leftmost forwarded addresses before adding any further proxy.
-- For recovery set `BREVO_API_KEY` and `BREVO_SENDER_EMAIL` on the backend only. Activate transactional sending, verify the sender and authenticate its domain where possible. Test delivery and reset with a controlled mailbox. Without these settings the existing Gmail SMTP path remains for local use and will fail on Render Free.
+
+## Password recovery via Gmail HTTPS
+
+1. Enable Gmail API in a dedicated Google Cloud project. Configure OAuth consent with only [gmail.send](https://developers.google.com/workspace/gmail/api/reference/rest/v1/users.messages/send) (`https://www.googleapis.com/auth/gmail.send`). For External Testing, add the sender account as a test user.
+2. Create a Web application OAuth client. For manual setup with [Google OAuth Playground](https://developers.google.com/oauthplayground/), register `https://developers.google.com/oauthplayground` as an authorized redirect URI. In Playground settings select **Use your own OAuth credentials**, offline access and consent prompt. Enter your client ID and secret there, authorize only the exact scope above as the sending account, and exchange the authorization code for tokens.
+3. Set these secret environment variables on the Render backend only. Never put them in frontend variables, source control, logs or commands.
+   - `GMAIL_CLIENT_ID` and `GMAIL_CLIENT_SECRET` from that OAuth client
+   - `GMAIL_REFRESH_TOKEN` from the exchange for that client
+   - `GMAIL_SENDER_EMAIL` matching the authorized mailbox
+4. Redeploy and test a reset with a controlled registered account. Check the inbox and spam folder and complete the reset within ten minutes. The public response deliberately does not confirm delivery. The server obtains a fresh access token for each send. No access token setting is required.
+
+**Token lifetime.** With External Testing, [Google expires refresh tokens after seven days](https://developers.google.com/identity/protocols/oauth2#expiration) for this scope. For ongoing service configure the appropriate production consent status, complete any required verification and authorize again. Replace the Render refresh token after expiration or revocation.
+
+Any populated Gmail setting selects Gmail. Partial configuration or delivery failure stops the send without retrying another provider. Leave all four empty to retain Brevo HTTPS with `BREVO_API_KEY` and `BREVO_SENDER_EMAIL`, or leave both providers empty for local Gmail SMTP with `SMTP_USER` and `SMTP_PASSWORD`. SMTP is blocked on Render Free.
 
 ## React static site
 
