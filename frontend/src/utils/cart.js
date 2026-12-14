@@ -1,7 +1,7 @@
 const positiveInteger = value => Number.isSafeInteger(value) && value > 0;
 
 export function cartKey(user) {
-  if (!user) return 'pangea.cart.v1.guest';
+  if (user?.role !== 'USER') return null;
   return positiveInteger(user.id) ? 'pangea.cart.v1.account.' + user.id : null;
 }
 

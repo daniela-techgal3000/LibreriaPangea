@@ -1,5 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { useCart } from '../context/useCart';
+import { useAuth } from '../context/AuthContext';
+import { useNavigate } from 'react-router';
 import { stockLimit } from '../utils/cart';
 import BookCover from './BookCover';
 
@@ -8,14 +10,22 @@ const prices = new Intl.NumberFormat('es-BO', {
 });
 
 function AddToCart({ book }) {
-  const { items, add, ready } = useCart();
+  const { items, add, ready, loading } = useCart();
+  const { isAuthenticated } = useAuth();
+  const navigate = useNavigate();
   const [added, setAdded] = useState(false);
   const timer = useRef(null);
   const quantity = items.find(item => item.id === book.id)?.quantity ?? 0;
   const atLimit = quantity >= stockLimit(book);
   useEffect(() => () => clearTimeout(timer.current), []);
 
+  if (loading || (isAuthenticated && !ready)) return null;
+
   function handleAdd() {
+    if (!isAuthenticated) {
+      navigate('/login', { state: { cartLogin: true } });
+      return;
+    }
     if (!add(book)) return;
     setAdded(true);
     clearTimeout(timer.current);
@@ -23,7 +33,7 @@ function AddToCart({ book }) {
   }
 
   return (
-    <button type="button" onClick={handleAdd} disabled={!ready || atLimit}
+    <button type="button" onClick={handleAdd} disabled={atLimit}
       className="mt-4 min-h-11 w-full rounded-lg bg-pangea-red px-2 py-2 text-sm text-white hover:bg-red-700 disabled:cursor-not-allowed disabled:bg-neutral-600">
       <span role="status">{added ? '¡Añadido!' : atLimit && quantity ? 'Límite alcanzado' : 'Añadir al carrito'}</span>
     </button>

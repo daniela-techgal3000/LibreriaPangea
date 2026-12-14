@@ -65,6 +65,12 @@ export default function Login() {
           Iniciar sesión
         </h1>
 
+        {state?.cartLogin && !error && (
+          <p role="status" className="mb-4 text-neutral-800">
+            Inicia sesión con tu cuenta de cliente para añadir libros al carrito.
+          </p>
+        )}
+
         {state?.passwordReset && !error && (
           <p role="status" className="mb-4 text-green-800">
             Contraseña actualizada correctamente. Inicia sesión con tu nueva contraseña.

@@ -2,7 +2,7 @@ import { beforeEach, test } from 'node:test';
 import assert from 'node:assert/strict';
 import { cartKey, cartSummary, createCartStore, money, priceInCents } from './src/utils/cart.js';
 
-const guest = cartKey(null);
+const customer = cartKey({ id: 1, role: 'USER' });
 const book = { id: 10, available: true, price: '19.99' };
 let saved;
 beforeEach(() => {
@@ -14,7 +14,7 @@ beforeEach(() => {
 });
 
 test('duplicates increase quantity and the minimum is one until removal', () => {
-  const cart = createCartStore(guest);
+  const cart = createCartStore(customer);
   assert.ok(cart.add(book));
   assert.ok(cart.add(book));
   assert.deepEqual(cart.snapshot(), [{ id: 10, quantity: 2 }]);
@@ -22,12 +22,12 @@ test('duplicates increase quantity and the minimum is one until removal', () => 
   cart.decrease(10);
   assert.equal(cart.snapshot()[0].quantity, 1);
   cart.remove(10);
-  assert.deepEqual(createCartStore(guest).snapshot(), []);
+  assert.deepEqual(createCartStore(customer).snapshot(), []);
   assert.equal(cartSummary([], []).canCheckout, false);
 });
 
 test('unavailable titles and quantities above known stock cannot be added', () => {
-  const cart = createCartStore(guest);
+  const cart = createCartStore(customer);
   assert.equal(cart.add({ ...book, available: false }), false);
   assert.equal(cart.add({ ...book, stock: 0 }), false);
   const limited = { ...book, stock: 2 };
@@ -59,34 +59,47 @@ test('cart rechecks price, existence and availability against current catalogue'
   assert.equal(cartSummary(items, [{ ...book, price: '20' }]).total, 4000n);
 });
 
-test('persistence separates guest and account carts and only saves book IDs and quantities', () => {
-  const first = cartKey({ id: 1, name: 'Persona' });
-  const second = cartKey({ id: 2 });
-  createCartStore(first).add(book);
-  createCartStore(guest).add({ ...book, id: 20 });
+test('guests, administrators and invalid accounts cannot read or change carts', () => {
+  saved.set('pangea.cart.v1.guest', '[{"id":10,"quantity":1}]');
+  createCartStore(customer).add(book);
+  const before = new Map(saved);
+  for (const user of [null, { id: 1, role: 'ADMIN' }, { id: 1 }, { id: 0, role: 'USER' }]) {
+    assert.equal(cartKey(user), null);
+    const cart = createCartStore(cartKey(user));
+    assert.deepEqual(cart.snapshot(), []);
+    assert.equal(cart.add(book), false);
+    cart.decrease(10);
+    cart.remove(10);
+  }
+  assert.deepEqual(saved, before);
+});
+
+test('switching customers preserves separate book IDs and quantities', () => {
+  const second = cartKey({ id: 2, role: 'USER' });
+  createCartStore(customer).add(book);
   assert.deepEqual(createCartStore(second).snapshot(), []);
-  assert.deepEqual(createCartStore(first).snapshot(), [{ id: 10, quantity: 1 }]);
-  assert.deepEqual(createCartStore(guest).snapshot(), [{ id: 20, quantity: 1 }]);
-  assert.equal(saved.get(first), '[{"id":10,"quantity":1}]');
-  assert.equal(createCartStore(cartKey({})).add(book), false);
+  createCartStore(second).add({ ...book, id: 20 });
+  assert.deepEqual(createCartStore(customer).snapshot(), [{ id: 10, quantity: 1 }]);
+  assert.deepEqual(createCartStore(second).snapshot(), [{ id: 20, quantity: 1 }]);
+  assert.equal(saved.get(customer), '[{"id":10,"quantity":1}]');
 });
 
 test('malformed JSON, duplicates and invalid records are safely ignored', () => {
   for (const value of ['{', 'null', 'false', '{}', '[null,{},4]']) {
-    saved.set(guest, value);
-    assert.deepEqual(createCartStore(guest).snapshot(), []);
+    saved.set(customer, value);
+    assert.deepEqual(createCartStore(customer).snapshot(), []);
   }
-  saved.set(guest, JSON.stringify([
+  saved.set(customer, JSON.stringify([
     { id: 1, quantity: 0 }, { id: 2, quantity: -1 }, { id: 3, quantity: '1' },
     { id: 4, quantity: 1.5 }, { id: '10', quantity: 1 }, { id: 5, quantity: 1e25 },
     { id: 10, quantity: 1, price: '0' }, { id: 10, quantity: 1 },
   ]));
-  assert.deepEqual(createCartStore(guest).snapshot(), [{ id: 10, quantity: 1 }]);
+  assert.deepEqual(createCartStore(customer).snapshot(), [{ id: 10, quantity: 1 }]);
 });
 
 test('blocked storage leaves a working in-memory cart', () => {
   Object.defineProperty(window, 'localStorage', { get() { throw new Error('unavailable'); } });
-  const cart = createCartStore(guest);
+  const cart = createCartStore(customer);
   assert.ok(cart.add(book));
   assert.equal(cart.snapshot().length, 1);
 });

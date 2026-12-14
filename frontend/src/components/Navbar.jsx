@@ -8,7 +8,7 @@ const linkStyle = 'shrink-0 text-[15px] font-semibold uppercase transition-color
 
 const Navbar = () => {
   const { user, isAuthenticated, isAdmin, logout } = useAuth();
-  const { count } = useCart();
+  const { count, ready } = useCart();
   const navigate = useNavigate();
 
   async function handleLogout() {
@@ -30,13 +30,13 @@ const Navbar = () => {
         >
           Inicio
         </Link>
-        <Link to="/carrito" aria-label={`Carrito de compras, ${count} productos`}
+        {ready && <Link to="/carrito" aria-label={`Carrito de compras, ${count} productos`}
           className="ml-auto inline-flex min-h-11 shrink-0 items-center gap-1.5 hover:text-pangea-red md:order-last">
           <FiShoppingCart aria-hidden="true" className="size-5" />
           <span aria-live="polite" className="min-w-5 rounded-full bg-pangea-red px-1 text-center text-xs leading-5 text-white">
             {count}
           </span>
-        </Link>
+        </Link>}
       </>
     }>
 

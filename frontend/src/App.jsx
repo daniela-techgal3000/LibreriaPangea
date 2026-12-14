@@ -43,7 +43,9 @@ function App() {
       <Route path="/" element={<Home />} />
       <Route element={<PublicLayout />}>
         <Route path="/catalogo" element={<StoreBooks />} />
-        <Route path="/carrito" element={<Cart />} />
+        <Route element={<ProtectedRoute allowedRoles={['USER']} />}>
+          <Route path="/carrito" element={<Cart />} />
+        </Route>
         <Route path="/conocenos" element={<Conocenos />} />
         <Route path="/login" element={<Login />} />
         <Route path="/forgot-password" element={<ForgotPassword />} />
